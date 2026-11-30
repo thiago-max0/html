@@ -1,0 +1,18 @@
+1.verificar se o git está instalado "git"
+1.1 (opcional) git clone https:github
+2.git config --global user.name "...."
+3.git config --global user.email "...."
+4.git init
+5.git -a
+
+---------------------------------
+python -m venv venv  
+# cria o ambiente virtual ( IMPORTANTE! NÂO SUBIR NO GIT")
+
+pip freeze > requirements.txt
+
+pip list ( lista as dependências do projeto)
+
+pip install -r requirements.txt
+
+.\venv\Scripts\Activate.ps1
